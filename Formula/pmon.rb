@@ -3,8 +3,8 @@
 class Pmon < Formula
   desc "Local macOS activity monitor: find what makes the machine sluggish"
   homepage "https://github.com/kKEo/macos-proc-monitor"
-  url "https://github.com/kKEo/macos-proc-monitor/releases/download/v0.2.6/pmon-0.2.6.tar.gz"
-  sha256 "5db22c8030a2fe73cfef7f0128013e74c89f63afeb25130100ba416e311cd190"
+  url "https://github.com/kKEo/macos-proc-monitor/releases/download/v0.2.7/pmon-0.2.7.tar.gz"
+  sha256 "a4730404ff97ec83bbd8809cfaacd5d582f19e19842e573b8b9f5bf12fea8b6b"
 
   livecheck do
     url :stable
@@ -12,8 +12,8 @@ class Pmon < Formula
   end
 
   bottle do
-    root_url "https://github.com/kKEo/macos-proc-monitor/releases/download/v0.2.6"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "193bfe1d770f4261bb3a9662052faebcfb1208572e0ec2d7becb942c6eea3a74"
+    root_url "https://github.com/kKEo/macos-proc-monitor/releases/download/v0.2.7"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "f6b2b62554d302ef1bc65cde537b6f6b4ad496483b1c013e380ba68a5a8eb893"
   end
 
   # The release archive holds prebuilt Apple Silicon binaries; pmon needs macOS 14 or later.
